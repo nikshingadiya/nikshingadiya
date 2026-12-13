@@ -9,7 +9,7 @@ Building intelligent systems by combining AI research, engineering, and real-wor
 I work across **Machine Learning, Deep Learning, LLMs, RAG, Agentic AI, Computer Vision, and scalable AI infrastructure** — taking ideas from problem formulation and technical research to architecture, implementation, and production.
 
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shingadiyanikhil1634@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhil-shingadiya/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikhilshingadiya/)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=flat-square&logo=x&logoColor=white)](https://twitter.com/nikshingadiya)
 [![Kaggle](https://img.shields.io/badge/Kaggle-Explore-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/nikshingadiya)
 
